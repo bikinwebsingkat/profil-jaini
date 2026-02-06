@@ -1,0 +1,91 @@
+/* Mengatur font dan background seluruh halaman */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Mengatur kotak profil (Card) */
+.card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    text-align: center;
+    max-width: 350px;
+}
+
+/* Mengatur gambar agar bulat */
+.profile-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 5px solid #007bff;
+    margin-bottom: 15px;
+}
+
+/* Mengatur tombol */
+button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+/* Memberi jarak antar link */
+.social-links {
+    margin: 20px 0;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+/* Mengubah link menjadi kotak tombol */
+.btn-link {
+    text-decoration: none; /* Menghilangkan garis bawah */
+    color: #555;
+    border: 1px solid #ddd;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+/* Efek saat kursor diarahkan ke link */
+.btn-link:hover {
+    background-color: #f0f0f0;
+    border-color: #007bff;
+    color: #007bff;
+}
+/* Media Query: Kode di dalam sini hanya jalan jika layar HP (maksimal lebar 480px) */
+@media (max-width: 480px) {
+    .card {
+        width: 90%; /* Kotak akan melebar mengikuti layar HP */
+        padding: 20px;
+        margin: 10px;
+    }
+
+    h1 {
+        font-size: 20px; /* Mengecilkan ukuran tulisan nama agar tidak tumpah */
+    }
+
+    .profile-img {
+        width: 100px; /* Mengecilkan foto sedikit agar pas di layar kecil */
+        height: 100px;
+    }
+
+    .social-links {
+        flex-direction: column; /* Link sosmed jadi berderet ke bawah, bukan ke samping */
+        gap: 5px;
+    }
+}
